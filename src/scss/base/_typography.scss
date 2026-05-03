@@ -1,0 +1,16 @@
+@use '../abstracts/mixins' as mixins;
+
+@include mixins.font-face('Inter', 'Inter-Regular', $weight: 400, $style: normal);
+@include mixins.font-face(
+	'Inter',
+	'Inter-Medium',
+	$weight: 500,
+	$style: normal
+);
+@include mixins.font-face(
+	'Inter',
+	'Inter-SemiBold',
+	$weight: 600,
+	$style: normal
+);
+@include mixins.font-face('Inter', 'Inter-Bold', $weight: 700, $style: normal);

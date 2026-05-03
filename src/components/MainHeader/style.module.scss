@@ -1,0 +1,81 @@
+@use '../../scss/abstracts/media' as *;
+
+.logo {
+	img {
+		max-width: 8.625rem;
+		max-height: 5.25rem;
+	}
+}
+
+.mainHeader {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: clamp(1rem, 3vw, 2rem);
+	padding-block: var(--space-sm);
+}
+
+.searchForm {
+	display: grid;
+	grid-template-columns: 1fr 1rem;
+	background: var(--color-surface-muted);
+	border: 0.0625rem solid var(--color-border-soft);
+	border-radius: var(--radius-pill);
+	padding: 1rem 1.5rem;
+	width: clamp(20rem, 44vw, 40.625rem);
+	input {
+		border: none;
+		outline: none;
+		font-size: var(--font-size-sm);
+		background: transparent;
+	}
+	button {
+		cursor: pointer;
+	}
+}
+
+.phone {
+	display: grid;
+	justify-items: end;
+	@include tablet {
+		display: none;
+	}
+	a {
+		font-weight: var(--body-font-weight-semiBold);
+		font-size: var(--font-size-lg);
+		line-height: var(--body-line-height-sm);
+		letter-spacing: -0.04em;
+		color: var(--color-primary);
+	}
+	span {
+		font-weight: 400;
+		line-height: var(--body-line-height-sm);
+		color: var(--color-text-dark-muted);
+	}
+}
+
+.btnModal {
+	font-weight: var(--body-font-weight-medium);
+	line-height: var(--body-line-height-md);
+	color: var(--color-white);
+	padding: var(--space-xl) var(--space-2xl);
+	border-radius: var(--radius-pill);
+	background: var(--color-primary);
+	@include tablet {
+		display: none;
+	}
+}
+
+.userBtn {
+	display: none;
+	@include tablet {
+		display: block;
+	}
+}
+
+.mainHeaderBasket {
+	display: none;
+	@include tablet {
+		display: block;
+	}
+}

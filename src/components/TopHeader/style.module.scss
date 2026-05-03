@@ -1,0 +1,27 @@
+@use '../../scss/abstracts/media' as *;
+.topHeader {
+	background: var(--color-surface-muted);
+	@include tablet {
+		display: none;
+	}
+}
+
+.topWrapper {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 1rem;
+
+	ul {
+		display: flex;
+		gap: 2.5rem;
+		padding-block: 0.5rem;
+		li {
+			a {
+				font-size: var(--link-font-size);
+				line-height: var(--body-line-height-sm);
+				color: var(--color-text-dark-muted);
+			}
+		}
+	}
+}

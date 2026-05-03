@@ -1,0 +1,39 @@
+@use '../../scss/abstracts/media' as *;
+
+.basket {
+	font-weight: var(--body-font-weight-medium);
+	font-size: var(--link-font-size);
+	line-height: var(--body-line-height-sm);
+	color: var(--color-primary);
+	display: flex;
+	align-items: center;
+	gap: var(--space-xs);
+	padding: 0.5rem 0.625rem;
+	@include tablet {
+		padding: 1.1rem;
+		border-radius: var(--radius-round);
+		background: var(--color-surface-soft);
+	}
+}
+
+.title {
+	display: none;
+}
+
+.wrapper {
+	position: relative;
+	span {
+		position: absolute;
+		top: -0.625rem;
+		right: -0.625rem;
+		z-index: 1;
+		font-weight: var(--body-font-weight-semiBold);
+		font-size: var(--font-size-xs);
+		line-height: var(--body-line-height-sm);
+		text-align: center;
+		color: var(--color-white);
+		background: var(--color-accent-muted);
+		padding: var(--space-xxs) var(--space-md);
+		border-radius: var(--radius-round);
+	}
+}
