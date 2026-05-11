@@ -1,5 +1,23 @@
+@use '../../scss/abstracts/mixins' as *;
+
 .menu {
-	ul {
-		display: flex;
+	color: var(--color-white);
+	background: var(--color-primary);
+}
+
+.items {
+	display: flex;
+	align-items: center;
+}
+
+.item {
+	padding: 1rem 2.5rem;
+	text-wrap: nowrap;
+	cursor: pointer;
+	@include hover {
+		background: var(--color-accent-muted);
+	}
+	&:last-of-type {
+		margin-left: auto;
 	}
 }
